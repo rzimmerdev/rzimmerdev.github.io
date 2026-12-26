@@ -3,6 +3,6 @@ import { site } from "./site";
 
 export function useTitle(title?: string) {
   useEffect(() => {
-    document.title = title ? `${title} | ${site.title}` : `${site.title} | ${site.tagline}`;
+    document.title = title ? `${title} | ${site.title}` : site.title;
   }, [title]);
 }

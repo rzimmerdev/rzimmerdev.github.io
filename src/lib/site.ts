@@ -1,6 +1,5 @@
 export const site = {
   title: "rzimmerdev",
-  tagline: "Programmer and finance researcher",
   description: "Blogs, code and papers on recent topics",
   url: "https://rzimmerdev.github.io",
   author: "Rafael Zimmer",
