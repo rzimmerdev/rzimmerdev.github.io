@@ -1,0 +1,22 @@
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: OAI-SearchBot
+User-agent: ClaudeBot
+User-agent: Claude-Web
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: PerplexityBot
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: Amazonbot
+User-agent: cohere-ai
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: *
+Allow: /about/
+Allow: /cv/
+Disallow: /
+
+Sitemap: https://rzimmerdev.github.io/sitemap.xml
