@@ -152,15 +152,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="badges">
-        {badges.map((badge) => (
-          <img
-            key={badge.label}
-            src={`https://img.shields.io/badge/${encodeURIComponent(badge.label)}-${badge.color}?style=for-the-badge&logo=${badge.logo}&logoColor=${badge.logoColor}`}
-            alt={badge.label}
-          />
-        ))}
-      </section>
       <section>
         <h2>News</h2>
         <ul>
@@ -229,6 +220,15 @@ export default function AboutPage() {
       {/*     ))} */}
       {/*   </div> */}
       {/* </section> */}
+      <section className="badges">
+        {badges.map((badge) => (
+          <img
+            key={badge.label}
+            src={`https://img.shields.io/badge/${encodeURIComponent(badge.label)}-${badge.color}?style=for-the-badge&logo=${badge.logo}&logoColor=${badge.logoColor}`}
+            alt={badge.label}
+          />
+        ))}
+      </section>
     </section>
   );
 }
